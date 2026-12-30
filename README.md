@@ -14,4 +14,24 @@ I used Python for the balances and sensitivity analysis, Excel for independent f
 - [Selective leaching study](https://doi.org/10.1007/s40831-026-01568-y)
 - [Pilot process study](https://doi.org/10.11949/0438-1157.20240004)
 
+## Technical poster
+
+![BatteryReclaim Lab technical poster, October 2026. Open the image to read it at full size.](figures/technical-poster.png)
+
+BatteryReclaim Lab technical poster, October 2026. Open the image to read it at full size.
+
+## Follow the calculations
+
+![Study 1 tracks lithium from the feed through the assumed downstream losses.](figures/lithium-balance.png)
+
+Study 1 tracks lithium from the feed through the assumed downstream losses.
+
+![Study 2 reconstructs the pathway reported for the pilot process.](figures/pilot-process.png)
+
+Study 2 reconstructs the pathway reported for the pilot process.
+
+![MATLAB thermal cross-checks use pure-water properties as a reference.](figures/thermal-crosscheck.png)
+
+MATLAB thermal cross-checks use pure-water properties as a reference.
+
 For access to my working files or permission to reuse my original materials, [Contact me on LinkedIn](https://www.linkedin.com/in/rohith-s-ragavan/). Published research is available under the terms stated by its publisher.
