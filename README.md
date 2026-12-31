@@ -11,6 +11,8 @@ Where does the lithium go after leaching, and how much product revenue would a r
 
 The first figure is modeled elemental lithium in a candidate product. Product purity and saleability require measurements. The second calculation uses historical prices and excludes additional site energy, labour and capital costs. The two studies describe different feedstocks and boundaries.
 
+**[Work through the lithium balance](examples/lithium-balance.md)** · [Download the stage data](examples/lithium-balance.csv)
+
 ## Languages and engineering tools
 
 | Language or tool | Contribution |
