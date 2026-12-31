@@ -11,7 +11,15 @@ Where does the lithium go after leaching, and how much product revenue would a r
 
 The first figure is modeled elemental lithium in a candidate product. Product purity and saleability require measurements. The second calculation uses historical prices and excludes additional site energy, labour and capital costs. The two studies describe different feedstocks and boundaries.
 
-I used Python for the balances and sensitivity analysis, Excel for independent formula checks, and MATLAB with CoolProp for pure-water thermal checks. Source papers underpinning the two cases are linked below.
+## Languages and engineering tools
+
+| Language or tool | Contribution |
+| --- | --- |
+| Python | Calculated lithium balances and tested how changes in assumptions affect the results. |
+| Microsoft Excel | Provided independent formula checks against the calculated balances. |
+| MATLAB and CoolProp | Checked thermal calculations against pure-water properties. |
+
+### Study sources
 
 - [Selective leaching study](https://doi.org/10.1007/s40831-026-01568-y)
 - [Pilot process study](https://doi.org/10.11949/0438-1157.20240004)
